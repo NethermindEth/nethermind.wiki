@@ -1,1 +1,1 @@
-Welcome to the nethermind wiki!
+[Ropsten Sync](https://github.com/NethermindEth/nethermind/wiki/Ropsten-Sync)
