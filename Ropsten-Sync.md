@@ -1,11 +1,11 @@
 ### Windows config file:
-configs/ropsten_windows.config.json
+`configs/ropsten_windows.config.json`
 
 ### Linux / MacOS config file:
-configs/ropsten_posix.config.json
+`configs/ropsten_posix.config.json`
 
 ### Run command:
-dotnet Nethermind.Runner.dll --config configs/ropsten_windows.config.json --baseDbPath C:\nethermind_db
+`dotnet Nethermind.Runner.dll --config configs/ropsten_windows.config.json --baseDbPath C:\nethermind_db`
 
 ...config output logs to console first
 
